@@ -1,0 +1,10 @@
+# Dépendances backend (API, collecteur, règles, base). Le frontend a son propre fichier.
+fastapi
+uvicorn
+httpx
+sqlalchemy>=2.0
+psycopg2-binary   # uniquement pour PostgreSQL
+pyjwt
+bcrypt
+python-jose[cryptography]
+python-multipart
